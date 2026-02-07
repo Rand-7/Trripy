@@ -1,0 +1,71 @@
+.hero {
+  width: 100%;
+  height: 100vh;
+  position: relative;
+  margin-top: 0;
+}
+
+.hero-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1;
+}
+
+.hero-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: #fff;
+}
+
+.hero-text h1 {
+  font-size: 3.5rem;
+  font-weight: 800;
+}
+
+.hero-btn {
+  padding: 15px 30px;
+  margin-top: 20px;
+  border: none;
+  border-radius: 6px;
+  background: #fff;
+  font-size: 1.1rem;
+  font-weight: bold;
+  cursor: pointer;
+}
+/* الأكواد الأساسية التي أرسلتها تبقى كما هي، ونضيف في النهاية: */
+
+@media screen and (max-width: 850px) {
+  .hero-text {
+    width: 90%; /* لضمان عدم التصاق النص بالحواف */
+    top: 55%; /* إنزال النص قليلاً لأن الناف بار في الموبايل قد تغطيه */
+  }
+
+  .hero-text h1 {
+    font-size: 2.5rem; /* تصغير العنوان ليناسب الموبايل */
+    white-space: normal; /* السماح للنص بالنزول لسطر جديد إذا كان طويلاً */
+  }
+
+  .hero-text p {
+    font-size: 1.1rem;
+    padding: 0 10px;
+  }
+
+  .hero-btn {
+    padding: 12px 25px;
+    font-size: 1rem;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .hero-text h1 {
+    font-size: 2rem; /* تصغير إضافي للشاشات الصغيرة جداً */
+  }
+  
+  .hero {
+    height: 80vh; /* تقليل ارتفاع الهيرو في الموبايل ليعطي مجالاً لرؤية المحتوى بالأسفل */
+  }
+}

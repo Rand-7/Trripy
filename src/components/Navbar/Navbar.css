@@ -1,0 +1,110 @@
+.navbar {
+    align-items: center;
+background-color: rgb(255, 255, 255);
+
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 15px 5px 0px;
+    display: flex;
+    height: 80px;
+    justify-content: space-between;
+    left: 50%;
+    position: fixed;
+    top: 20px;
+    transform: translate(-50%);
+    width: 95%;
+    z-index: 9999;
+    border-radius: 13px;
+    padding: 0px 30px;
+}
+
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.nav-menu {
+  display: flex;
+  list-style: none;
+  align-items: center;
+}
+
+.nav-menu li {
+  margin: 0 15px;
+}
+
+/* Navbar.css */
+.signup-btn-link {
+  text-decoration: none; /* إزالة الخط تحت الرابط */
+}
+
+.signup-btn {
+  /* التنسيقات الموجودة عندك مسبقاً */
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  background-color: #f1f1f1;
+  font-weight: bold;
+  cursor: pointer;
+  white-space: nowrap; /* لضمان بقاء الكلمة في سطر واحد */
+}
+/* الكود القديم الذي أرسلته يبقى كما هو، ونضيف عليه ما يلي: */
+
+.menu-icons {
+  display: none; /* مخفية في الشاشات الكبيرة */
+  cursor: pointer;
+  font-size: 1.5rem;
+}
+
+@media screen and (max-width: 850px) {
+  .navbar {
+    width: 100%; /* تأخذ كامل العرض في الموبايل */
+    top: 0;
+    border-radius: 0;
+    left: 0;
+    transform: none;
+    padding: 0 20px;
+  }
+
+  .menu-icons {
+    display: block; /* تظهر أيقونة المنيو */
+  }
+
+  .nav-menu {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    background: #fff;
+    width: 100%; /* العرض كامل */
+    height: auto;
+    position: absolute;
+    top: 80px; /* تحت الناف بار مباشرة */
+    left: -100%; /* مخفية خارج الشاشة جهة اليسار */
+    opacity: 0;
+    transition: 0.3s ease-in-out;
+    padding: 20px;
+    border-radius: 0 0 13px 13px;
+    box-shadow: 0 15px 15px rgba(0, 0, 0, 0.1);
+  }
+
+  .nav-menu.active {
+    left: 0; /* تظهر عند الضغط */
+    opacity: 1;
+  }
+
+  .nav-menu li {
+    margin: 15px 0; /* مسافات عمودية بين الروابط */
+    width: 100%;
+  }
+
+  .nav-menu li a {
+    width: 100%;
+    display: block;
+    font-size: 1.2rem;
+  }
+
+  .signup-btn {
+    width: 100%; /* زر الساين أب يأخذ عرض كامل */
+    margin: 10px 0;
+  }
+}

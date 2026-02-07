@@ -1,0 +1,94 @@
+/* Destination.css */
+.destination {
+  padding: 5rem 0; /* مسافة من الأعلى والأسفل */
+  text-align: center;
+}
+
+.destination h1 {
+  font-size: 3rem;
+}
+
+/* تنسيق العناصر داخل الداتا */
+.first-des, .first-des-reverse {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 4.5rem;
+}
+
+.first-des-reverse {
+  flex-direction: row-reverse; /* عكس الاتجاه للقسم الثاني */
+}
+
+.des-text {
+  width: 45%;
+  text-align: start;
+}
+
+.des-text h2 {
+  padding-bottom: 1rem;
+}
+
+.image {
+  width: 50%;
+  display: flex;
+  justify-content: space-between;
+  position: relative;
+}
+
+.image img {
+  width: 49%;
+  height: 350px;
+  object-fit: cover;
+  border-radius: 6px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* لضمان عدم بدء المحتوى من بداية الشاشة (بسبب تثبيت الناف بار) */
+body {
+  padding-top: 80px; 
+}
+
+/* الأكواد الأساسية التي أرسلتها تبقى كما هي، ونضيف في النهاية: */
+
+@media screen and (max-width: 850px) {
+  .destination {
+    margin: 4rem 1rem; /* إضافة هوامش جانبية للموبايل */
+  }
+
+  .destination h1 {
+    font-size: 2.5rem;
+  }
+
+  /* تحويل النصوص والصور لتصبح فوق بعضها */
+  .first-des, 
+  .first-des-reverse {
+    flex-direction: column-reverse; /* النص يظهر تحت الصور دائماً في الموبايل */
+    margin-top: 2rem;
+  }
+
+  .des-text {
+    width: 100%; /* النص يأخذ كامل العرض */
+    text-align: center; /* توسيط النص للموبايل */
+    margin-top: 1.5rem;
+  }
+
+  .image {
+    width: 100%; /* الصور تأخذ كامل العرض */
+    margin: 1.5rem 0;
+  }
+
+  .image img {
+    height: 250px; /* تقليل الارتفاع قليلاً ليناسب الشاشات الصغيرة */
+  }
+}
+
+@media screen and (max-width: 480px) {
+    .destination h1 {
+        font-size: 2rem;
+    }
+    
+    .image img {
+        height: 200px;
+    }
+}
